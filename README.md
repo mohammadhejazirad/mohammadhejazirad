@@ -4,6 +4,15 @@ I build web apps and run them on Linux. Two questions keep turning into projects
 
 **[Portfolio ↗](https://mohammadrezahejazirad.ir/)**　·　[All repositories](https://github.com/mohammadhejazirad?tab=repositories)　·　[فارسی](#fa)
 
+## What I work with
+
+<p align="center">
+<img src="./assets/languages.svg" width="390" alt="Languages — JavaScript, TypeScript, PHP, Python" />
+<img src="./assets/backend.svg" width="390" alt="Backend — Laravel, NestJS, AdonisJS, Node.js" />
+<img src="./assets/frontend.svg" width="390" alt="Frontend — Nuxt, Next.js, Vue, React" />
+<img src="./assets/deployment.svg" width="390" alt="Deployment — Linux, Docker, Nginx, GitHub Actions" />
+</p>
+
 ## Selected work
 
 <table>
@@ -49,14 +58,13 @@ Compare VPS plans under the same workload, including network tests against Irani
 </tr>
 </table>
 
-## What I work with
-
-**Languages**　 `JavaScript` `TypeScript` `PHP` `Python`  
-**Backend**　 `Laravel` `NestJS` `AdonisJS`  
-**Frontend**　 `Nuxt` `Next.js`  
-**Deployment**　 `Linux` `Docker` `Nginx` `GitHub Actions`
-
 I use AI coding agents to explore languages outside this stack. One agent-assisted project is [PayamBridge](https://github.com/mohammadhejazirad/PayamBridge), a PHP SDK for Iranian messaging platforms.
+
+## GitHub activity
+
+[![Public repositories, followers and contributions over the last 12 complete weeks](./activity.svg)](https://github.com/mohammadhejazirad?tab=overview)
+
+<sub>Weekly totals use UTC. [Daily refresh](https://github.com/mohammadhejazirad/mohammadhejazirad/actions/workflows/activity.yml) · Icons by [Devicon](https://devicon.dev/)</sub>
 
 <a id="fa"></a>
 <details>
@@ -66,3 +74,5 @@ I use AI coding agents to explore languages outside this stack. One agent-assist
 
 </details>
 
+
+<img src="./assets/runner.svg" width="100%" alt="A little robot following a Git branch" />

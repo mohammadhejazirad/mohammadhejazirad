@@ -4,7 +4,8 @@ from pathlib import Path
 import json
 import subprocess
 
-end = datetime.now(timezone.utc).date()
+today = datetime.now(timezone.utc).date()
+end = today
 end -= timedelta(days=end.weekday()+1)
 start = end - timedelta(days=83)
 query = """query($from: DateTime!, $to: DateTime!) {
@@ -33,6 +34,7 @@ svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBo
 for i,(label,n) in enumerate(stats):
     x=40+240*i
     svg.append(f'<text x="{x}" y="46">{label}</text><text x="{x}" y="93" class="value">{n:,}</text>')
+svg.append(f'<text x="960" y="411" text-anchor="end" style="font-size:14px">Updated {today:%d %b %Y}</text>')
 svg.append(f'<text x="40" y="146">Weekly contributions</text><text x="960" y="146" text-anchor="end">{start:%d %b %Y} – {end:%d %b %Y} UTC</text>')
 for i,n in enumerate(weeks):
     x=76+i*77
