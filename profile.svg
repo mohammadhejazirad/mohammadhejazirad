@@ -1,0 +1,29 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1200" height="336" viewBox="0 0 1200 336">
+<title>MohammadReza HejaziRad • Full-stack developer</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#081222"/><stop offset="1" stop-color="#112949"/></linearGradient>
+<linearGradient id="glass" x2=".95" y2=".3"><stop stop-color="#11678a"/><stop offset="1" stop-color="#163957"/></linearGradient>
+<pattern id="grid" width="80" height="40" patternUnits="userSpaceOnUse"><path d="M0 20L40 0 80 20 40 40Z" fill="none" stroke="#92e6ff" opacity=".12"/></pattern>
+<linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white"/></linearGradient>
+<mask id="m"><rect width="600" height="336" x="600" fill="url(#fade)"/></mask>
+<g id="layer" stroke-linejoin="round" stroke-width="2">
+<path d="M-150 0v18L0 93l150-75V0" fill="#091b36"/>
+<path d="M0 75v18l150-75V0" fill="#183c60"/>
+<path d="M-150 0L0-75 150 0 0 75Z" fill="url(#glass)"/>
+<path d="M-126 0L0-63 126 0 0 63Z" fill="none" opacity=".4"/>
+<path d="M-126 21l8 4m7 3 8 4m7 3 8 4" stroke-width="4"/>
+</g></defs>
+<rect width="1200" height="336" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="336" rx="24" fill="url(#grid)" mask="url(#m)"/>
+<g transform="translate(944 114)">
+<g fill="none" stroke="#51e7ce" stroke-width="2"><path d="M-150 108l-45 22h-22l-54 27M150 54l70 35M-70-40l-73-36h-82" opacity=".65"/>
+<circle cx="-271" cy="157" r="5" fill="#51e7ce"/><circle cx="220" cy="89" r="5" fill="#51e7ce"/><circle cx="-225" cy="-76" r="5" fill="#51e7ce"/></g>
+<use xlink:href="#layer" y="108" stroke="#9485ff"/><use xlink:href="#layer" y="54" stroke="#58bfff"/><use xlink:href="#layer" stroke="#55efd9"/>
+<path d="M-40-18L-82 0l42 18M40-18L82 0 40 18M20-32l-40 64" fill="none" stroke="#c1fff4" stroke-width="10" stroke-linejoin="round"/>
+</g>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="58" y="67" font-family="monospace" font-size="21" letter-spacing="3" fill="#61f0d7">~/ MRHR</text>
+<text x="54" y="149" font-weight="700" font-size="67" letter-spacing="-3" fill="#f3f8ff">MohammadReza</text>
+<text x="54" y="221" font-weight="700" font-size="67" letter-spacing="-3" fill="#69efda">HejaziRad</text>
+<text x="58" y="285" font-size="27" fill="#c6d9ee">Full-stack developer  ·  Web &amp; infrastructure</text>
+</g></svg>
